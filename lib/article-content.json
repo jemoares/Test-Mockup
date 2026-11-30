@@ -260,151 +260,258 @@
     ]
   },
   "article4": {
-  "title": "What AI in retail needs from the systems underneath it",
+  "title": "AI is about to expose retail’s dirty little secret",
   "hero": {
     "category": "",
-    "headline": "What AI in retail needs from the systems underneath it",
-    "subtitle": "Australian retailers are investing heavily in AI. Far fewer have a record their systems can safely act on. A look at why this difference decides which retailers get useful work out of agents and which find agents acting on numbers that were already wrong.",
-    "byline": "In collaboration with Annexa",
+    "headline": "AI is about to expose retail’s dirty little secret",
+    "subtitle": "For decades, retailers have relied on human ingenuity to compensate for disconnected systems. Agentic commerce is about to make that rather expensive habit considerably more visible.",
+    "byline": "By Annexa | NORA Edit",
     "meta": "07 Nov 2026  •  4 MIN READ",
     "heroImage": "Annexa-Hero-Image-Article.jpg"
   },
   "sections": [
-    {
-      "type": "paragraph",
-      "dropCap": "T",
-      "content": "he Australian retail sector has settled the question of whether to invest in AI, with 83.4% of retailers expecting AI and agentic commerce to change how shoppers buy. Investment is already directed at product content, onsite search, personalisation and customer service."
-    },
-    {
-      "type": "paragraph",
-      "content": "The problem is no longer access to AI models. <strong>What retailers lack is a record those models can be trusted to read.</strong>"
-    },
-    {
-      "type": "heading",
-      "content": "Why agentic AI changes the data problem"
-    },
-    {
-      "type": "paragraph",
-      "content": "Generative AI tolerates imperfect data. When the output is a product description or drafted customer email, a person reviews it before anyone else does."
-    },
-    {
-      "type": "paragraph",
-      "content": "Agentic work is different. Someone approving a replenishment order sees the quantity the agent has proposed, but not necessarily the stock position it read to get there. If that position came from systems that had not reconciled, the quantity can look reasonable and still be wrong. <strong>The error is in the input rather than the output, making it much harder to catch.</strong>"
-    },
-    {
-      "type": "paragraph",
-      "content": "Research shows the sector splitting along that line. 66% of retail respondents are using generative models and large language models, against 58% elsewhere. On agentic AI in production, the ordering reverses: 29% for retail against 32% across industries."
-    },
-    {
-      "type": "paragraph",
-      "content": "<strong>Retail is ahead on the technology that produces drafts and behind on the technology that produces actions.</strong>"
-    },
-    {
-      "type": "paragraph",
-      "content": "The most instructive demonstration came from OpenAI. Instant Checkout, which let shoppers buy inside ChatGPT, launched in September 2025 and was withdrawn in March 2026, with Forrester attributing the retreat in part to product data that was frequently wrong on stock availability, delivery timing and shipping cost."
-    },
-    {
-      "type": "paragraph",
-      "content": "<strong>Even access to leading AI models could not overcome unreliable underlying product data.</strong>"
-    },
-    {
-      "type": "heading",
-      "content": "What does an agent need to act?"
-    },
-    {
-      "type": "paragraph",
-      "content": "An agent needs <strong>current data, consistent definitions, clear permissions and an audit trail.</strong>"
-    },
-    {
-      "type": "paragraph",
-      "content": "This is where the underlying ERP becomes critical. But having an ERP is not the same as having consolidated onto one. If warehouse, inventory, order and finance systems still hold different versions of the truth, the reconciliation problem remains."
-    },
-    {
-      "type": "paragraph",
-      "content": "For retailers that have consolidated properly, the opportunities are fairly immediate."
-    },
-    {
-      "type": "heading",
-      "content": "Where agents can start doing the work"
-    },
-    {
-      "type": "paragraph",
-      "content": "<strong>Replenishment is often the first candidate.</strong> An agent can watch what is selling, check stock on hand and what’s already on order, then propose a quantity for approval. But it only works if there is one reliable inventory number to read."
-    },
-    {
-      "type": "paragraph",
-      "content": "<strong>Order exceptions are another opportunity.</strong> If an item isn’t available at the warehouse due to ship it, an agent can determine whether to split the shipment, source it elsewhere or issue a refund. But that decision depends on live stock and order data sitting together."
-    },
-    {
-      "type": "paragraph",
-      "content": "<strong>Supplier invoice matching is even more mechanical.</strong> An agent can compare the invoice, purchase order and goods receipt, passing clean matches through to payment and escalating discrepancies. Where those records sit in separate systems, the reconciliation problem remains."
-    },
-    {
-      "type": "heading",
-      "content": "Governance can’t come afterwards"
-    },
-    {
-      "type": "paragraph",
-      "content": "Governance is where the sequencing usually goes wrong. Oxford Economics found that 49% of businesses report AI agents have already taken incorrect actions during pilots or deployment, while 43% have no human-in-the-loop process for agentic workflows at all."
-    },
-    {
-      "type": "paragraph",
-      "content": "An ERP arrives with many of those controls already in place, including role-based permissions, approval thresholds, delegation rules and audit logging. <strong>A control enforced by the system can be demonstrated to an auditor. An instruction sitting in an agent’s prompt cannot.</strong>"
-    },
-    {
-      "type": "heading",
-      "content": "The foundation is the strategy"
-    },
-    {
-      "type": "paragraph",
-      "content": "Most retailers still rate their data foundations as some way short of ready, with identity resolution and single customer view among the capabilities furthest behind."
-    },
-    {
-      "type": "paragraph",
-      "content": "But that gap also describes how few competitors have done the work, which is what makes doing it valuable. A retailer with one reliable record can put agents into replenishment and exception handling and take cost out of both. A retailer without one is buying tools that sit on top of the same reconciliation problem and paying people to bridge it."
-    },
-    {
-      "type": "paragraph",
-      "content": "Retail’s AI constraint has moved somewhere less exciting than the discussion suggests. The differentiator is not the model or the tooling, both of which are available to everyone on comparable terms."
-    },
-    {
-      "type": "paragraph",
-      "content": "<strong>It is whether the systems underneath can hand work to each other without a person in the middle translating between them.</strong>"
-    },
-    {
-      "type": "paragraph",
-      "content": "<strong>The foundation is not what a retailer builds before the strategy. It is the strategy.</strong>"
-    },
-    {
-      "type": "paragraph",
-      "content": "If this is the question in front of your team, our Retail Outlook Report 2026 covers this in more detail, with industry data on what fragmented systems cost ANZ retailers, including the $2.6m leak most carry unmeasured, and how T2, Boody, Ultra Violette and Petdirect built a unified foundation."
-    },
-    {
-      "type": "heading",
-      "content": "About Annexa"
-    },
-    {
-      "type": "paragraph",
-      "content": "Annexa is a leading NetSuite solution provider and systems integration partner supporting mid-market and enterprise organisations across Australia and New Zealand. The company brings deep experience across finance, multi-entity operations, supply chain, eCommerce and advanced integration, delivering ERP solutions that improve visibility, lift performance and create scalable foundations for growth."
-    },
-    {
-      "type": "paragraph",
-      "content": "<a class=\"article-button\" target=\"_blank\" href=\"#\">Annexa Website</a>"
-    },
-    {
-      "type": "heading",
-      "content": "Sources"
-    },
-    {
-      "type": "list",
-      "items": [
-        "Inside Digital &amp; eCommerce 2026, Arktic Fox, June 2026",
-        "The ROI of Gen AI and Agents 2026, Snowflake, June 2026",
-        "Value of AI Report 2026, Oxford Economics, July 2026",
-        "OpenAI Instant Checkout, reporting by CNBC with analysis from Forrester, March 2026"
-      ]
-    }
-  ]
+  {
+    "type": "paragraph",
+    "dropCap": "E",
+    "content": "very retailer has them. The employee who knows which inventory number to ignore. The finance manager who reconciles what two systems insist are different versions of the same transaction. The operations director whose most reliable source of intelligence is a spreadsheet that technically shouldn’t exist."
+  },
+  {
+    "type": "paragraph",
+    "content": "These people are rarely accounted for in technology investment strategies. Yet they perform one of retail’s most critical functions: making disconnected businesses behave as though they are connected."
+  },
+  {
+    "type": "paragraph",
+    "content": "Artificial intelligence is about to put that arrangement under considerable pressure."
+  },
+  {
+    "type": "paragraph",
+    "content": "According to Arktic Fox’s 2026 research, 83.4% of Australian retailers expect AI and agentic commerce to change how consumers shop. But perhaps the more consequential disruption will happen behind the shopfront, where the quality of a retailer’s operational infrastructure will increasingly determine its ability to compete."
+  },
+  {
+    "type": "heading",
+    "content": "The danger of being efficiently wrong"
+  },
+  {
+    "type": "paragraph",
+    "content": "Until recently, the consequences of poor data were largely contained by human intervention."
+  },
+  {
+    "type": "paragraph",
+    "content": "Generative AI has allowed retailers to extend that arrangement. A questionable product description can be rewritten. An inaccurate customer email can be intercepted. Human judgement remains the circuit breaker, where review is in place."
+  },
+  {
+    "type": "paragraph",
+    "content": "Agentic AI changes the economics of getting things wrong."
+  },
+  {
+    "type": "paragraph",
+    "content": "An agent tasked with replenishment may produce an entirely logical purchase order based on an entirely inaccurate stock position. Its reasoning may be impeccable. Its execution may be flawless. The commercial outcome may be disastrous."
+  },
+  {
+    "type": "paragraph",
+    "content": "The problem is not that the AI has failed. It is that it has faithfully executed the dysfunction of the business employing it."
+  },
+  {
+    "type": "paragraph",
+    "content": "Research from Snowflake reveals an interesting divergence. Some 66% of retail respondents are using generative AI and large language models, compared with 58% across other industries. Yet when it comes to agentic AI in production, retail falls behind: 29% against 32% across industries."
+  },
+  {
+    "type": "paragraph",
+    "content": "Retail is comparatively good at deploying intelligence that produces content. It appears less comfortable deploying intelligence that makes decisions."
+  },
+  {
+    "type": "paragraph",
+    "content": "That distinction deserves more attention."
+  },
+  {
+    "type": "heading",
+    "content": "Even OpenAI couldn’t escape retail’s plumbing"
+  },
+  {
+    "type": "paragraph",
+    "content": "One of the more instructive episodes in agentic commerce came not from a retailer, but from OpenAI itself."
+  },
+  {
+    "type": "paragraph",
+    "content": "Its Instant Checkout initiative, launched in September 2025, promised to bring purchasing directly into the ChatGPT experience. By March 2026, the company had retreated from that approach."
+  },
+  {
+    "type": "paragraph",
+    "content": "Forrester’s analysis pointed, in part, to a remarkably unglamorous problem: unreliable information about product availability, delivery times and shipping costs."
+  },
+  {
+    "type": "paragraph",
+    "content": "For all the sophistication of the technology, the transaction still depended on knowing whether a product was actually available and how much it would cost to deliver."
+  },
+  {
+    "type": "paragraph",
+    "content": "The episode should give retail executives pause. Access to some of the world’s most advanced artificial intelligence did not eliminate the need for accurate operational data."
+  },
+  {
+    "type": "paragraph",
+    "content": "Retail’s next frontier may be less about intelligence than integrity."
+  },
+  {
+    "type": "heading",
+    "content": "The hidden economics of human middleware"
+  },
+  {
+    "type": "paragraph",
+    "content": "Fragmented systems carry a cost that rarely appears as a discrete line on the P&L."
+  },
+  {
+    "type": "paragraph",
+    "content": "It sits across headcount, excess inventory, delayed decisions, manual reconciliation, missed sales and operational exceptions. Individually, these costs are absorbed into the everyday running of the business. Collectively, they can represent a significant drag on profitability."
+  },
+  {
+    "type": "paragraph",
+    "content": "Annexa’s 2026 Retail Outlook Report puts a figure of $2.6 million on this often unmeasured leakage."
+  },
+  {
+    "type": "paragraph",
+    "content": "For years, retailers have effectively employed people as middleware: translating, correcting and transferring information between systems that cannot reliably communicate with one another."
+  },
+  {
+    "type": "paragraph",
+    "content": "The commercial opportunity presented by agentic AI is not simply to replace that labour with automation. It is to remove the need for the work in the first place."
+  },
+  {
+    "type": "paragraph",
+    "content": "Automating a reconciliation problem is not the same as solving it."
+  },
+  {
+    "type": "heading",
+    "content": "Where the real AI advantage will emerge"
+  },
+  {
+    "type": "paragraph",
+    "content": "Much of the public conversation around retail AI remains focused on the customer interface. Yet some of the most compelling near-term returns may emerge in considerably less glamorous corners of the business."
+  },
+  {
+    "type": "paragraph",
+    "content": "Replenishment. Supplier invoice matching. Order exceptions. Inventory allocation."
+  },
+  {
+    "type": "paragraph",
+    "content": "These are high-frequency operational decisions where small improvements can compound into meaningful financial returns."
+  },
+  {
+    "type": "paragraph",
+    "content": "But each depends on a deceptively difficult prerequisite: a reliable, shared version of commercial reality."
+  },
+  {
+    "type": "paragraph",
+    "content": "An agent cannot intelligently allocate inventory if the warehouse and commerce platform disagree about what is available. It cannot resolve an order exception if it cannot see the alternatives. It cannot confidently reconcile a supplier invoice against incomplete purchasing and receiving records."
+  },
+  {
+    "type": "paragraph",
+    "content": "A properly integrated ERP architecture can provide that foundation. Simply owning an ERP, however, is no guarantee that the business has achieved it."
+  },
+  {
+    "type": "paragraph",
+    "content": "The distinction is between having connected technology and having a genuinely connected business."
+  },
+  {
+    "type": "heading",
+    "content": "Who gave the machine permission?"
+  },
+  {
+    "type": "paragraph",
+    "content": "There is another uncomfortable dimension to the agentic transition: accountability."
+  },
+  {
+    "type": "paragraph",
+    "content": "Research from Oxford Economics found that 49% of businesses reported AI agents taking incorrect actions during pilots or deployment. Meanwhile, 43% had no human-in-the-loop process for agentic workflows."
+  },
+  {
+    "type": "paragraph",
+    "content": "As agents move from recommending actions to executing them, governance becomes a commercial and operational imperative rather than a technology compliance exercise."
+  },
+  {
+    "type": "paragraph",
+    "content": "Who authorises a purchase? At what threshold does a decision require escalation? Who is accountable when an autonomous action produces a financial loss?"
+  },
+  {
+    "type": "paragraph",
+    "content": "These are not particularly new questions. Retailers have spent decades developing financial controls, approval hierarchies and audit mechanisms to answer them."
+  },
+  {
+    "type": "paragraph",
+    "content": "The challenge is ensuring that autonomous systems operate within those controls, rather than alongside them."
+  },
+  {
+    "type": "paragraph",
+    "content": "A prompt is not a financial control."
+  },
+  {
+    "type": "heading",
+    "content": "The competitive advantage nobody wants to talk about"
+  },
+  {
+    "type": "paragraph",
+    "content": "AI models are becoming increasingly accessible. The same capabilities that excite one retail board are broadly available to its competitors."
+  },
+  {
+    "type": "paragraph",
+    "content": "What is considerably harder to replicate is the operational discipline of a business that has spent years establishing reliable data, consistent processes and integrated systems."
+  },
+  {
+    "type": "paragraph",
+    "content": "This creates an interesting inversion in retail’s technology race."
+  },
+  {
+    "type": "paragraph",
+    "content": "The businesses that appear least innovative because they have been quietly investing in operational infrastructure may be better positioned to capitalise on AI than those announcing ambitious innovation programmes."
+  },
+  {
+    "type": "paragraph",
+    "content": "For retail boards, the more revealing question may no longer be: What is our AI strategy?"
+  },
+  {
+    "type": "paragraph",
+    "content": "It may be: How much of our business could we confidently allow a machine to run tomorrow?"
+  },
+  {
+    "type": "paragraph",
+    "content": "The answer will reveal rather more about a retailer’s competitive readiness than the number of AI initiatives in its innovation pipeline."
+  },
+  {
+    "type": "paragraph",
+    "content": "Annexa’s Retail Outlook Report 2026 examines the hidden commercial cost of fragmented systems across Australian and New Zealand retail, alongside the experiences of T2, Boody, Ultra Violette and Petdirect in building unified operational foundations."
+  },
+  {
+    "type": "heading",
+    "content": "About Annexa"
+  },
+  {
+    "type": "paragraph",
+    "content": "Annexa is a NetSuite solution provider and systems integration partner working with mid-market and enterprise organisations across Australia and New Zealand, specialising in finance, supply chain, commerce and operational transformation."
+  },
+  {
+    "type": "heading",
+    "content": "Sources"
+  },
+  {
+    "type": "paragraph",
+    "content": "Inside Digital & eCommerce 2026, Arktic Fox, June 2026"
+  },
+  {
+    "type": "paragraph",
+    "content": "The ROI of Gen AI and Agents 2026, Snowflake, June 2026"
+  },
+  {
+    "type": "paragraph",
+    "content": "Value of AI Report 2026, Oxford Economics, July 2026"
+  },
+  {
+    "type": "paragraph",
+    "content": "CNBC reporting on OpenAI Instant Checkout, with analysis from Forrester, March 2026"
+  },
+  {
+    "type": "paragraph",
+    "content": "Annexa Retail Outlook Report 2026"
+  }
+]
 },
   "article5": {
     "title": "Powerful partnerships: the end of the hero retailer",
@@ -1257,25 +1364,37 @@
     ]
   },
   "article14": {
-    "title": "From Tools to Agents",
+    "title": "Who recommends your brand when AI does the shopping?",
     "hero": {
-      "headline": "From Tools to Agents",
-      "subtitle": "Birdeye’s Tony Van-Eyk on AI visibility, reviews and where retail leaders should start",    
+      "headline": "Who recommends your brand when AI does the shopping?",
+      "subtitle": "Birdeye’s Tony Van-Eyk on the new economics of brand visibility, the rising influence of customer reviews and which jobs retailers should be handing over to AI.",    
       "byline": "In collaboration with Birdeye",
       "meta": "04 Nov 2026 • Video podcast",
       "heroImage": "Birdeye-hero-image-Article.jpg"
   },
-  "sections": [
-    {
-      "type": "paragraph",
-      "content": "In conversation with Patrick Rechsteiner, AI Advisor on NORA’s Advisory Council, Australia Managing Director Tony Van-Eyk explains how those agents work in practice. He covers why reviews rank second in AI visibility, how to decide which jobs belong to AI, and why retail leaders should start with small wins."
-    },
-    {
-      "type": "video",
-      "src": "https://player.vimeo.com/video/1247432447?badge=0&autopause=0&player_id=0&app_id=58479",
-      "title": "Birdeye podcast: Tony Van-Eyk in conversation with Patrick Rechsteiner"
-    }
-  ]
+ "sections": [
+  {
+    "type": "paragraph",
+    "dropCap": "R",
+    "content": "etailers have spent decades competing for the attention of consumers. Increasingly, they will need to compete for the attention of machines."
+  },
+  {
+    "type": "paragraph",
+    "content": "As AI becomes an intermediary between brands and shoppers, some of retail’s most overlooked assets – customer reviews, local reputation and everyday social interactions – could become disproportionately influential."
+  },
+  {
+    "type": "paragraph",
+    "content": "In conversation with Patrick Recksteiner, AI Advisor on NORA’s Advisory Council, Birdeye’s Australian Managing Director Tony Van-Eyk explores what this shift means for multi-location retailers."
+  },
+  {
+    "type": "paragraph",
+    "content": "From tracking brand visibility across 6,500 AI prompts to deploying agents that manage customer interactions at scale, the conversation examines where autonomous AI is delivering practical value, why customer reviews are emerging as a powerful signal in AI discovery, and how retail leaders can distinguish meaningful automation from expensive experimentation."
+  },
+  {
+    "type": "paragraph",
+    "content": "The question is no longer simply where AI can help. It is which parts of the business retailers are prepared to let it run."
+  }
+]
 },
   "article15": {
     "title": "Retail at a turning point",
@@ -1746,117 +1865,289 @@
     ]
   },
   "article19": {
-    "title": "The performance trap: what an uneven marketing split costs Australian retailers",
+    "title": "The great retail addiction: renting customers instead of owning demand",
     "hero": {
       "category": "RETAIL &middot; STRATEGY",
-      "headline": "The performance trap: what an uneven marketing split costs Australian retailers",
-      "subtitle": "Australian retailers may be spending more to win customers while underinvesting in the brand that keeps them. At NORA’s Hyperelevance Summit, presenters argued that brand building and a genuine sense of purpose can lift loyalty and margin together.",
+      "headline": "The great retail addiction: renting customers instead of owning demand",
+      "subtitle": "Australian retailers have become remarkably sophisticated at buying customers and considerably less disciplined at giving them a reason to return. Is the industry’s obsession with measurable marketing returns quietly undermining its long-term value?",
       "byline": "",
       "meta": "17 Nov 2026  •  4 MIN READ",
       "heroImage": "HRS-Hero-Image-Article.jpg"
     },
     "sections": [
-      {
-        "type": "paragraph",
-        "content": "Most Australian businesses have developed an expensive habit."
-      },
-      {
-        "type": "paragraph",
-        "content": "According to NORA’s Hyperelevance Summit, they put 90 percent of their budgets into performance marketing. Brand building gets the remaining 10 percent."
-      },
-      {
-        "type": "paragraph",
-        "content": "Price competition may explain why."
-      },
-      {
-        "type": "paragraph",
-        "content": "Will On, co-founder of Shippit, said pricing pressure is one big lever for the retailers he works with. When The Iconic launched free delivery, he said, it “changed the game for everyone,” and rivals had to match it. “When rivals keep matching each other’s offers, the spend that wins the next sale can look like the safest bet.”"
-      },
-      {
-        "type": "paragraph",
-        "content": "Performance marketing mostly reaches the 5 percent of buyers who are buying now. The other 95 percent are in consideration or will buy soon, and brand investment builds that future demand today. Tomorrow’s growth comes at lower cost from a much larger pool of customers."
-      },
-      {
-        "type": "paragraph",
-        "content": "Best practice sits at 60 percent brand building and 40 percent performance marketing, according to Binet &amp; Field’s analysis of more than 1,000 commercial cases."
-      },
-      {
-        "type": "paragraph",
-        "content": "The first cost is margin. Presenters put the rise in performance marketing costs at 60 percent over the last four years. Customer acquisition costs rise with it, and customers switch brands for a 5 percent discount, which shows how little brand loyalty remains."
-      },
-      {
-        "type": "paragraph",
-        "content": "Speakers called the point where rising costs meet thin loyalty the ‘performance wall’."
-      },
-      {
-        "type": "paragraph",
-        "content": "Jordana Macfarlaine, formerly of Havaianas Australia, described the same pressure."
-      },
-      {
-        "type": "paragraph",
-        "content": "Rising acquisition costs are “really hard for a business to continue to keep up with,” she said, and “just churning out digital paid ads is not having any human connection or emotion in any way.”"
-      },
-      {
-        "type": "paragraph",
-        "content": "She gave the brand-side explanation for why customers leave. Without consistent storytelling, she said, “you are not relevant. And people will move on to the next product, the next brand, because they’re not really loyal to you.”"
-      },
-      {
-        "type": "paragraph",
-        "content": "The second cost is control. A defensible brand, speakers said, protects retailers from global marketplaces such as Temu and Shein."
-      },
-      {
-        "type": "paragraph",
-        "content": "The third is pricing power. Reduced price sensitivity is among the most underrated commercial benefits of emotional brand building."
-      },
-      {
-        "type": "paragraph",
-        "content": "Kieron Ritchard, former CEO of Fantastic Furniture, put the point plainly on the opening panel."
-      },
-      {
-        "type": "paragraph",
-        "content": "“Brands drive premium,” he said. “A brand earns that premium by truly understanding its foundations.”"
-      },
-      {
-        "type": "paragraph",
-        "content": "Understanding those foundations starts inside the business."
-      },
-      {
-        "type": "paragraph",
-        "content": "Purpose, Ritchard said, “connects first with your employee proposition, and then in turn to your customer value proposition.”"
-      },
-      {
-        "type": "paragraph",
-        "content": "That sequence is how purpose builds brand equity. Customers who connect with what a retailer stands for have a reason to keep choosing it when a rival offers a discount."
-      },
-      {
-        "type": "paragraph",
-        "content": "Impact storytelling is the strongest way to build that connection."
-      },
-      {
-        "type": "paragraph",
-        "content": "Giving back taps into hope, empathy and community. It gives customers something bigger to belong to, beyond the reach of any rival’s discount or ad spend. It builds warmth, trust and lasting affinity among customers who will buy later."
-      },
-      {
-        "type": "paragraph",
-        "content": "“The commitment has to last and match what the brand cares about because customers can read a mismatch as inauthentic,” Ritchard said."
-      },
-      {
-        "type": "paragraph",
-        "content": "In Australia, 74 percent of consumers seek out purpose-driven retailers, according to the summit and yet only 12 percent of Australian brands currently communicate a unified emotional brand story. That gap is unbuilt brand equity."
-      },
-      {
-        "type": "paragraph",
-        "content": "According to Macfarlaine, building that equity takes patience."
-      },
-      {
-        "type": "paragraph",
-        "content": "The former Marketing Director of Havaianas Australia said it took Havaianas “probably a year” before it started brand partnerships, because the team “needed to build that brand almost again.”"
-      },
-      {
-        "type": "paragraph",
-        "content": "Every retailer decides how much more to pay for customers who leave for a 5 percent discount. Brand equity decides how many of them stay."
-      }
-    ]
+  {
+    "type": "paragraph",
+    "content": "There is a peculiar irony at the heart of modern retail. The industry has never been better at targeting customers, yet many businesses are finding it increasingly expensive to persuade them to buy."
+  },
+  {
+    "type": "paragraph",
+    "content": "Retailers have invested heavily in understanding consumer behaviour, optimising conversion and eliminating friction. Yet somewhere along the way, many appear to have confused the ability to reach a customer with the ability to build demand."
+  },
+  {
+    "type": "paragraph",
+    "content": "The distinction is becoming commercially uncomfortable."
+  },
+  {
+    "type": "paragraph",
+    "content": "Figures presented at NORA’s Hyper-Relevance Summit suggest Australian businesses are allocating as much as 90% of their marketing budgets to performance marketing, leaving just 10% for brand building."
+  },
+  {
+    "type": "paragraph",
+    "content": "If representative of the wider industry, this is a clear marketing imbalance. It looks like a structural vulnerability."
+  },
+  {
+    "type": "paragraph",
+    "content": "Retailers are spending disproportionately on capturing demand today while neglecting the creation of demand tomorrow."
+  },
+  {
+    "type": "paragraph",
+    "content": "And the platforms selling them access to that demand have little incentive to change the arrangement."
+  },
+  {
+    "type": "heading",
+    "content": "The illusion of marketing efficiency"
+  },
+  {
+    "type": "paragraph",
+    "content": "Performance marketing has an almost irresistible appeal to retail executives. It is measurable, attributable and relatively easy to defend in a boardroom."
+  },
+  {
+    "type": "paragraph",
+    "content": "Brand investment is considerably more inconvenient. Its returns accumulate over time, resist neat attribution and rarely conform to quarterly reporting cycles."
+  },
+  {
+    "type": "paragraph",
+    "content": "The result is a corporate bias towards what can be measured rather than necessarily what creates the most value."
+  },
+  {
+    "type": "paragraph",
+    "content": "A paid search campaign may receive credit for converting a customer whose desire to purchase was established months earlier through brand exposure. The dashboard rewards the final interaction. The investment that made it possible is considerably harder to identify."
+  },
+  {
+    "type": "paragraph",
+    "content": "Retailers risk systematically overvaluing the capture of demand and undervaluing its creation."
+  },
+  {
+    "type": "paragraph",
+    "content": "The widely cited 95:5 marketing principle suggests that, in many categories, only a small proportion of potential customers are actively in the market at any given time. Yet much of retail’s marketing machinery is designed to compete for precisely that audience."
+  },
+  {
+    "type": "paragraph",
+    "content": "The remaining consumers represent future demand."
+  },
+  {
+    "type": "paragraph",
+    "content": "Binet and Field’s analysis of more than 1,000 commercial cases points towards a markedly different allocation: approximately 60% brand building and 40% activation, although the optimal balance varies by business and category."
+  },
+  {
+    "type": "paragraph",
+    "content": "The uncomfortable question is whether retailers are optimising their marketing or simply optimising what their reporting systems can see."
+  },
+  {
+    "type": "heading",
+    "content": "The customer you never really acquired"
+  },
+  {
+    "type": "paragraph",
+    "content": "Speakers at NORA’s summit put the increase in performance marketing costs at 60% over the past four years. They also pointed to consumers willing to switch retailers for a discount of just 5%."
+  },
+  {
+    "type": "paragraph",
+    "content": "Consider the commercial absurdity of that equation."
+  },
+  {
+    "type": "paragraph",
+    "content": "A retailer pays increasingly more to acquire a customer whose allegiance can subsequently be purchased by a competitor for considerably less."
+  },
+  {
+    "type": "paragraph",
+    "content": "Was that customer ever really acquired?"
+  },
+  {
+    "type": "paragraph",
+    "content": "Will On, co-founder of Shippit, described how competitive pressure can quickly turn differentiation into an industry-wide cost. When The Iconic introduced free delivery, it “changed the game for everyone”, forcing competitors to respond."
+  },
+  {
+    "type": "paragraph",
+    "content": "The same dynamic plays out across discounting, delivery propositions and promotional incentives."
+  },
+  {
+    "type": "paragraph",
+    "content": "What begins as a competitive advantage becomes an expectation. The customer benefits, the retailer absorbs the cost, and the distinction between competing brands narrows."
+  },
+  {
+    "type": "paragraph",
+    "content": "Retailers are effectively bidding against one another for increasingly interchangeable transactions."
+  },
+  {
+    "type": "paragraph",
+    "content": "The summit’s presenters described the point at which escalating acquisition costs collide with weakening loyalty as the ‘performance wall’."
+  },
+  {
+    "type": "paragraph",
+    "content": "It might equally be described as the point at which a retailer discovers it has built a highly efficient sales engine without building a sufficiently desirable brand."
+  },
+  {
+    "type": "heading",
+    "content": "You cannot out-discount Temu"
+  },
+  {
+    "type": "paragraph",
+    "content": "The rise of global marketplaces makes this vulnerability particularly acute for Australian retail."
+  },
+  {
+    "type": "paragraph",
+    "content": "Temu and Shein compete with enormous assortment, aggressive pricing and sophisticated customer acquisition machinery."
+  },
+  {
+    "type": "paragraph",
+    "content": "For Australian retailers, attempting to beat these businesses at their own game is a questionable long-term strategy."
+  },
+  {
+    "type": "paragraph",
+    "content": "Their more defensible territory lies in the things that are considerably harder to commoditise: identity, trust, cultural relevance, community and emotional connection."
+  },
+  {
+    "type": "paragraph",
+    "content": "Jordana Macfarlaine, formerly Marketing Director of Havaianas Australia, challenged the industry’s reliance on digital advertising."
+  },
+  {
+    "type": "quote",
+    "content": "“Just churning out digital paid ads is not having any human connection or emotion in any way,” she said."
+  },
+  {
+    "type": "paragraph",
+    "content": "Without consistent storytelling, she argued, customers simply move on to the next product or brand."
+  },
+  {
+    "type": "paragraph",
+    "content": "This is not an argument against performance marketing. It is an argument against expecting performance marketing to compensate for an absence of meaningful differentiation."
+  },
+  {
+    "type": "paragraph",
+    "content": "A retailer without a distinctive identity is particularly exposed in a market where someone else can almost always sell something cheaper."
+  },
+  {
+    "type": "heading",
+    "content": "Brand equity is margin protection"
+  },
+  {
+    "type": "paragraph",
+    "content": "Perhaps the most underappreciated commercial function of a brand is its ability to reduce price sensitivity."
+  },
+  {
+    "type": "paragraph",
+    "content": "Retailers routinely discuss brand investment in terms of awareness, reach and engagement. Far less attention is paid to its potential impact on gross margin."
+  },
+  {
+    "type": "paragraph",
+    "content": "Kieron Ritchard, former CEO of Fantastic Furniture, articulated the relationship succinctly."
+  },
+  {
+    "type": "quote",
+    "content": "“Brands drive premium,” he said."
+  },
+  {
+    "type": "paragraph",
+    "content": "A strong brand gives a business greater discretion over what it charges, how frequently it discounts and how aggressively it needs to pursue its next transaction."
+  },
+  {
+    "type": "paragraph",
+    "content": "It can also reduce dependence on third-party acquisition channels and strengthen the economics of repeat purchasing."
+  },
+  {
+    "type": "paragraph",
+    "content": "Viewed through this lens, brand equity is not simply a marketing asset. It is a form of commercial independence."
+  },
+  {
+    "type": "paragraph",
+    "content": "Perhaps brand investment deserves a more prominent place in conversations about enterprise value, rather than being treated primarily as a discretionary marketing expense."
+  },
+  {
+    "type": "heading",
+    "content": "Purpose has an economics problem, too"
+  },
+  {
+    "type": "paragraph",
+    "content": "Purpose has suffered from its own credibility crisis."
+  },
+  {
+    "type": "paragraph",
+    "content": "Years of corporate virtue signalling, seasonal campaigns and interchangeable sustainability messaging have made consumers understandably sceptical."
+  },
+  {
+    "type": "paragraph",
+    "content": "But dismissing purpose altogether risks overlooking something commercially significant: the human desire to identify with businesses that reflect our values."
+  },
+  {
+    "type": "paragraph",
+    "content": "Ritchard argued that authentic purpose begins inside the organisation, connecting first with the employee proposition before extending to the customer."
+  },
+  {
+    "type": "paragraph",
+    "content": "The sequence matters."
+  },
+  {
+    "type": "paragraph",
+    "content": "Purpose manufactured by a marketing department is relatively easy to imitate. Purpose embedded in the culture, decisions and behaviour of a business is considerably harder to replicate."
+  },
+  {
+    "type": "paragraph",
+    "content": "Figures shared at the summit suggest that 74% of Australian consumers seek out purpose-driven retailers, yet only 12% of Australian brands communicate a unified emotional brand story."
+  },
+  {
+    "type": "paragraph",
+    "content": "The gap suggests an opportunity, although stated consumer preferences do not always translate into purchasing behaviour."
+  },
+  {
+    "type": "paragraph",
+    "content": "Giving back, supporting communities and communicating genuine impact can create emotional associations that extend beyond the transaction. But their commercial value depends on consistency, credibility and relevance to the brand itself."
+  },
+  {
+    "type": "paragraph",
+    "content": "Purpose is not a substitute for a compelling product or competitive proposition. It is an additional reason to choose one business over another."
+  },
+  {
+    "type": "paragraph",
+    "content": "And in an increasingly commoditised market, additional reasons matter."
+  },
+  {
+    "type": "heading",
+    "content": "The tyranny of the quarterly dashboard"
+  },
+  {
+    "type": "paragraph",
+    "content": "Macfarlaine recalled that Havaianas spent approximately a year rebuilding its brand foundations before embarking on brand partnerships."
+  },
+  {
+    "type": "paragraph",
+    "content": "In an industry conditioned to expect immediate returns, that kind of patience is becoming unusual."
+  },
+  {
+    "type": "paragraph",
+    "content": "Yet it raises a broader question about retail leadership."
+  },
+  {
+    "type": "paragraph",
+    "content": "Have businesses become so focused on demonstrating short-term marketing effectiveness that they are inadvertently sacrificing long-term competitive advantage?"
+  },
+  {
+    "type": "paragraph",
+    "content": "Performance marketing can deliver revenue this quarter. Brand equity can influence the cost, quality and profitability of revenue for years to come."
+  },
+  {
+    "type": "paragraph",
+    "content": "The two should complement one another. But when one consistently consumes the resources of the other, the consequences eventually become visible in acquisition costs, promotional dependency and declining pricing power."
+  },
+  {
+    "type": "paragraph",
+    "content": "For retail boards, perhaps the most revealing question is not what return their marketing generated last quarter."
+  },
+  {
+    "type": "paragraph",
+    "content": "It is how much demand would remain if they stopped paying for it tomorrow."
+  }
+]
   },
     "article20": {
     "title": "Bridging worlds to thrive",

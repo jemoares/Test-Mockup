@@ -20,15 +20,15 @@ const ARTICLES = [
   { slug: "velocity-summit-2026-wrap-up", title: "Velocity Summit 2026 Wrap-up", contentKey: "article11" },
   { slug: "can-ai-make-recruitment-more-human-wingstop-australia-thinks-so", title: "Can AI make recruitment more human? Wingstop Australia thinks so.", contentKey: "article12" },
   { slug: "global-recommerce-giants", title: "Global recommerce giants vying for dominance in Aussie market", contentKey: "article13" },
-  { slug: "what-ai-in-retail-needs-from-the-systems-underneath-it", title: "What AI in retail needs from the systems underneath it", contentKey: "article4" },
+  { slug: "ai-is-about-to-expose-retails-dirty-little-secret", title: "AI is about to expose retail’s dirty little secret", contentKey: "article4" },
   { slug: "powerful-partnerships", title: "Powerful Partnerships: The End of the Hero Retailer", contentKey: "article5" },
   { slug: "next-gen-purpose", title: "Next Gen Purpose: Why Younger Consumers Are Redefining Success", contentKey: "article6" },
-  {slug: "from-tools-to-agents", title: "From Tools to Agents", contentKey: "article14"},
+  {slug: "who-recommends-your-brand-when-ai-does-the-shopping", title: "Who recommends your brand when AI does the shopping?", contentKey: "article14"},
   {slug: "retail-at-a-turning-point", title: "Retail at a turning point", contentKey: "article15"},
   {slug: "the-future-of-shopping-might-look-a-lot-like-its-past", title: "The future of shopping might look a lot like its past", contentKey: "article16"},
   {slug: "the-great-retail-decoupling", title: "The Great Retail Decoupling", contentKey: "article17"},
   {slug: "the-state-of-ai-in-retail", title: "The State of AI in Retail", contentKey: "article18"},
-  { slug: "performance-trap", title: "The performance trap: what an uneven marketing split costs Australian retailers", contentKey: "article19" },
+  { slug: "the-great-retail-addiction", title: "The great retail addiction: renting customers instead of owning demand", contentKey: "article19" },
   { slug: "bridging-worlds-to-thrive", title: "Bridging worlds to thrive", contentKey: "article20" }
 ];
 

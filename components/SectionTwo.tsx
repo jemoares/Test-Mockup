@@ -106,10 +106,9 @@ export function SectionTwo() {
                 padding: isMobile ? `0 ${r(60)}` : 0
               }}
             >
-              The performance trap: <br/>
-              what an uneven marketing <br/>
-              split costs Australian<br/>
-              retailers 
+              The great retail addiction: <br/>
+              renting customers <br/>
+              instead of owning demand 
             </h2>
           </ScrollReveal>
 
@@ -136,7 +135,7 @@ export function SectionTwo() {
                 fontWeight: 400,
               }}
             >
-              Australian retailers may be spending more to win customers while underinvesting in the brand that keeps them. At NORA’s Hyperelevance Summit, presenters argued that brand building and a genuine sense of purpose can lift loyalty and margin together.
+              Australian retailers have become remarkably sophisticated at buying customers and considerably less disciplined at giving them a reason to return. Is the industry’s obsession with measurable marketing returns quietly undermining its long-term value?
             </p>           
           </ScrollReveal>
 
@@ -190,7 +189,7 @@ export function SectionTwo() {
             to={HEADLINE[1]}
             style={{ position: "absolute", left: isMobile ? r(20) : r(59), top: isMobile ? r(1850) : r(600) }}
           >
-            <ReadLink href='/article/performance-trap' style={{ position: "absolute",left: isMobile ? r(60) : 0, top: isMobile? r(0) : r(18), fontSize: isMobile ? r(50) : undefined}} isMobile={isMobile}/>
+            <ReadLink href='/article/the-great-retail-addiction' style={{ position: "absolute",left: isMobile ? r(60) : 0, top: isMobile? r(0) : r(18), fontSize: isMobile ? r(50) : undefined}} isMobile={isMobile}/>
 
 
           {/* <ScrollReveal
