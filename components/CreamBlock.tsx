@@ -706,7 +706,11 @@ function ArticleCard({
                 whiteSpace: "pre-line",
               }}
             >
-              {title}
+              {title === "The future of shopping might look a lot like its past"
+              ? isMobile
+                ? "The future of\nshopping\nmight look a lot\nlike its past"
+                : "The future of shopping\nmight look a lot like\nits past"
+              : title}
             </h3>
             {author && <span
               className="font-inter" 

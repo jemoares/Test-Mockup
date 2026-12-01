@@ -76,24 +76,38 @@ export function Body({ content }: { content?: any }) {
         {content?.sections.map((section: any, index: any) => (
           <Reveal key={index} delay={section.type === "heading" ? 0.04 : 0}>
             {section.type === "paragraph" && (
-              <p className="font-inter" style={pStyle}>
-                {section.dropCap && (
-                  <span
-                    className="font-arapey"
+              <div>
+                {section.dividerBefore && (
+                  <div
+                    aria-hidden
                     style={{
-                      float: "left",
-                      fontSize: isMobile ? "clamp(52px, 15vw, 68px)" : r(82),
-                      lineHeight: isMobile ? "clamp(46px, 13vw, 60px)" : r(60),
-                      paddingRight: r(20),
-                      paddingTop: r(6),
-                      color: COLORS.white,
+                      width: "100%",
+                      height: "1px",
+                      background: "rgba(255,255,255,0.5)",
+                      marginBottom: r(20),
                     }}
-                  >
-                    {section.dropCap}
-                  </span>
+                  />
                 )}
-                <span dangerouslySetInnerHTML={{ __html: section.content || "" }} />
-              </p>
+
+                <p className="font-inter" style={pStyle}>
+                  {section.dropCap && (
+                    <span
+                      className="font-arapey"
+                      style={{
+                        float: "left",
+                        fontSize: isMobile ? "clamp(52px, 15vw, 68px)" : r(82),
+                        lineHeight: isMobile ? "clamp(46px, 13vw, 60px)" : r(60),
+                        paddingRight: r(20),
+                        paddingTop: r(6),
+                        color: COLORS.white,
+                      }}
+                    >
+                      {section.dropCap}
+                    </span>
+                  )}
+                  <span dangerouslySetInnerHTML={{ __html: section.content || "" }} />
+                </p>
+              </div>
             )}
             {section.type === "video" && section.src && (
               <div
@@ -250,32 +264,62 @@ export function Body({ content }: { content?: any }) {
             {section.type === "list" && section.items && (
               <div>
                 {section.title && (
-                  <p
-                    className="font-inter"
+                  section.title === "Sources" ? (
+                    <h3
+                    className="font-ivy"
                     style={{
-                      fontSize: isMobile ? "clamp(17px, 4.6vw, 20px)" : r(19.8),
-                      lineHeight: BODY_LH,
-                      color: COLORS.white,
-                      width: isMobile ? "100%" : r(700),
-                      margin: 0,
+                      ...h3Style,
                       marginBottom: r(16),
                     }}
                   >
                     {section.title}
-                  </p>
+                  </h3>
+                  ) : (
+                    <p className="font-inter" style={{
+                        fontSize: isMobile ? "clamp(24px, 6vw, 32px)" : r(30),
+                        lineHeight: isMobile ? "1.2" : r(40),
+                        letterSpacing: "-0.3px",
+                        color: COLORS.white,
+                        margin: 0,
+                        marginBottom: r(16),
+                      }}>
+                      {section.title}
+                    </p>
+                  )
                 )}
                 <ul
                   className="font-inter"
                   style={{
-                    fontSize: BODY_FS,
-                    lineHeight: BODY_LH,
+                    fontSize: section.title === "Sources" ? r(13) : BODY_FS,
+                    lineHeight: section.title === "Sources" ? r(20) : BODY_LH,
+                    letterSpacing: section.title === "Sources" ? r(0.2) : r(0.28),
+                    display: section.title === "Sources" ? "flex" : undefined,
+                    flexDirection: section.title === "Sources" ? "column" : undefined,
+                    gap: section.title === "Sources" ? r(6) : undefined,
                     color: COLORS.white,
                     width: isMobile ? "100%" : r(700),
                     margin: 0,
-                    paddingLeft: "3%",
+                    paddingLeft: section.title === "Sources"
+                    ? (isMobile ? "20px" : r(30))
+                    : "3%",
                   }}
                 >
-                  {section.items.map((item: string, itemIndex: number) => <li key={itemIndex} className="font-inter" dangerouslySetInnerHTML={{ __html: item }} />)}
+                  {section.items.map((item: string, itemIndex: number) => (
+                  <li
+                    key={itemIndex}
+                    className="font-inter"
+                    style={
+                      section.title === "Sources"
+                        ? {
+                            fontSize: isMobile ? "clamp(12px, 3.2vw, 13px)" : r(13),
+                            lineHeight: isMobile ? "1.45" : r(20),
+                            letterSpacing: r(0.2),
+                          }
+                        : undefined
+                    }
+                    dangerouslySetInnerHTML={{ __html: item }}
+                  />
+                ))}
                 </ul>
               </div>
             )}

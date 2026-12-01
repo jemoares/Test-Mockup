@@ -265,7 +265,7 @@
     "category": "",
     "headline": "AI is about to expose retail’s dirty little secret",
     "subtitle": "For decades, retailers have relied on human ingenuity to compensate for disconnected systems. Agentic commerce is about to make that rather expensive habit considerably more visible.",
-    "byline": "By Annexa | NORA Edit",
+    "byline": "In collaboration with Annexa",
     "meta": "07 Nov 2026  •  4 MIN READ",
     "heroImage": "Annexa-Hero-Image-Article.jpg"
   },
@@ -477,6 +477,7 @@
   },
   {
     "type": "paragraph",
+    "dividerBefore": true,
     "content": "Annexa’s Retail Outlook Report 2026 examines the hidden commercial cost of fragmented systems across Australian and New Zealand retail, alongside the experiences of T2, Boody, Ultra Violette and Petdirect in building unified operational foundations."
   },
   {
@@ -488,31 +489,18 @@
     "content": "Annexa is a NetSuite solution provider and systems integration partner working with mid-market and enterprise organisations across Australia and New Zealand, specialising in finance, supply chain, commerce and operational transformation."
   },
   {
-    "type": "heading",
-    "content": "Sources"
+    "type": "list",
+    "title": "Sources",
+    "items": [
+      "Inside Digital & eCommerce 2026, Arktik Fox, June 2026",
+      "The ROI of Gen AI and Agents 2026, Snowflake, June 2026",
+      "Value of AI Report 2026, Oxford Economics, July 2026",
+      "CNBC reporting on OpenAI Instant Checkout, with analysis from Forrester, March 2026",
+      "Annexa Retail Outlook Report 2026"
+    ]
+  } 
+  ] 
   },
-  {
-    "type": "paragraph",
-    "content": "Inside Digital & eCommerce 2026, Arktic Fox, June 2026"
-  },
-  {
-    "type": "paragraph",
-    "content": "The ROI of Gen AI and Agents 2026, Snowflake, June 2026"
-  },
-  {
-    "type": "paragraph",
-    "content": "Value of AI Report 2026, Oxford Economics, July 2026"
-  },
-  {
-    "type": "paragraph",
-    "content": "CNBC reporting on OpenAI Instant Checkout, with analysis from Forrester, March 2026"
-  },
-  {
-    "type": "paragraph",
-    "content": "Annexa Retail Outlook Report 2026"
-  }
-]
-},
   "article5": {
     "title": "Powerful partnerships: the end of the hero retailer",
     "hero": {
@@ -1387,6 +1375,10 @@
     "content": "In conversation with Patrick Recksteiner, AI Advisor on NORA’s Advisory Council, Birdeye’s Australian Managing Director Tony Van-Eyk explores what this shift means for multi-location retailers."
   },
   {
+  "type": "video",
+  "src": "https://player.vimeo.com/video/1247432447?badge=0&autopause=0&player_id=0&app_id=58479"
+  },
+  {
     "type": "paragraph",
     "content": "From tracking brand visibility across 6,500 AI prompts to deploying agents that manage customer interactions at scale, the conversation examines where autonomous AI is delivering practical value, why customer reviews are emerging as a powerful signal in AI discovery, and how retail leaders can distinguish meaningful automation from expensive experimentation."
   },
@@ -1871,7 +1863,7 @@
       "headline": "The great retail addiction: renting customers instead of owning demand",
       "subtitle": "Australian retailers have become remarkably sophisticated at buying customers and considerably less disciplined at giving them a reason to return. Is the industry’s obsession with measurable marketing returns quietly undermining its long-term value?",
       "byline": "",
-      "meta": "17 Nov 2026  •  4 MIN READ",
+      "meta": "14 Nov 2026  •  4 MIN READ",
       "heroImage": "HRS-Hero-Image-Article.jpg"
     },
     "sections": [

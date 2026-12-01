@@ -207,7 +207,7 @@ export const EDITORIAL_ARTICLES: GCard[] = [
     href: "/article/the-great-retail-addiction/?from=home",
     author: "",
     image: "HRS-Tile.jpg",
-    date: "2026-06-10T00:00:00Z",
+    date: "2026-11-14T00:00:00Z",
   },
   {
     kind: "wide",
