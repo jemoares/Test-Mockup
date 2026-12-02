@@ -128,16 +128,14 @@ export function Hero() {
             >
               {isMobile ? (
          <>
-            The future of<br />
-            shopping<br />
-            might look a lot<br />
-            like its past<br />
+          Live selling -  <br />
+          where are <br /> 
+          we at?
           </>
         ) : (
           <>
-            The future of shopping<br />
-            might look a lot like<br />
-            its past
+          Live selling -  <br />
+          where are we at?
           </>
         )}
             </h1>
@@ -179,9 +177,9 @@ export function Hero() {
           {/* READ ARTICLE (with divider) — builds third, beneath the paragraph */}
           <Reveal
             delay={1}
-            style={{ position: "absolute", left: isMobile ? r(20) : r(59), top: isMobile ? r(1600) : r(550) }}
+            style={{ position: "absolute", left: isMobile ? r(20) : r(59), top: isMobile ? r(1450) : r(500) }}
           >
-          <ReadLink href="/article/the-future-of-shopping-might-look-a-lot-like-its-past?from=home" style={{ position: "absolute",left: isMobile ? r(60) : 0, top: isMobile? r(0) : r(18), fontSize: isMobile ? r(50) : undefined}} isMobile={isMobile} />          </Reveal>
+          <ReadLink href="/article/live-selling-where-are-we-at?from=home" style={{ position: "absolute",left: isMobile ? r(60) : 0, top: isMobile? r(0) : r(18), fontSize: isMobile ? r(50) : undefined}} isMobile={isMobile} />          </Reveal>
 
         </div>
       </section>

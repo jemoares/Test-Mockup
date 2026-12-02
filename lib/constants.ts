@@ -177,8 +177,8 @@ export const EDITORIAL_ARTICLES: GCard[] = [
     top: 0,
     blurb:
       "As live selling gains momentum in Australia, Whatnot's Alex McCauley believes the next evolution...",
-    title: "The future of shopping might look a lot like its past",
-    href: "/article/the-future-of-shopping-might-look-a-lot-like-its-past?from=home",
+    title: "Live selling - where are we at?",
+    href: "/article/live-selling-where-are-we-at?from=home",
     author: "",
     image: "Whatnot-Tile.jpg",
     date: "2026-11-09T00:00:00Z",
@@ -259,8 +259,8 @@ export const EDITORIAL_ARTICLES_FEATURED_POV: GCard[] = [
     top: 0,
     blurb:
       "As live selling gains momentum in Australia, Whatnot's Alex McCauley believes the next evolution...",
-    title: "The future of shopping might look a lot like its past",
-    href: "/article/the-future-of-shopping-might-look-a-lot-like-its-past?from=home",
+    title: "Live selling - where are we at?",
+    href: "/article/live-selling-where-are-we-at?from=home",
     author: "",
     image: "Whatnot-Tile.jpg",
     date: "2026-11-09T00:00:00Z",
