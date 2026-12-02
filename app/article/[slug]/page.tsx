@@ -25,7 +25,7 @@ const ARTICLES = [
   { slug: "next-gen-purpose", title: "Next Gen Purpose: Why Younger Consumers Are Redefining Success", contentKey: "article6" },
   {slug: "who-recommends-your-brand-when-ai-does-the-shopping", title: "Who recommends your brand when AI does the shopping?", contentKey: "article14"},
   {slug: "retail-at-a-turning-point", title: "Retail at a turning point", contentKey: "article15"},
-  {slug: "live-selling-where-are-we-at", title: "Live selling - where are we at?", contentKey: "article16"},
+  {slug: "the-future-of-shopping-might-look-a-lot-like-its-past", title: "The future of shopping might look a lot like its past", contentKey: "article16"},
   {slug: "the-great-retail-decoupling", title: "The Great Retail Decoupling", contentKey: "article17"},
   {slug: "the-state-of-ai-in-retail", title: "The State of AI in Retail", contentKey: "article18"},
   { slug: "the-great-retail-addiction", title: "The great retail addiction: renting customers instead of owning demand", contentKey: "article19" },
