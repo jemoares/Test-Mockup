@@ -94,8 +94,8 @@ export function Hero({ content }: { content: any }) {
         duration={1.2}
         style={{
           position: "relative",
-          width: isMobile ? "min(39vw, 195px)" : r(180),
-          height: isMobile ? "min(39vw, 195px)" : r(180),
+          width: isMobile ? "60px" : r(180),
+          height: isMobile ? "60px" : r(180),
           borderRadius: "50%",
           overflow: "hidden",
         }}
@@ -110,9 +110,9 @@ export function Hero({ content }: { content: any }) {
             objectFit: "cover",
             display: "block",
             transform:
-              speaker.image === "jono-spragg.jpg"
-                ? "translateY(20px) scale(1.8)"
-                : "none",
+            speaker.image === "jono-spragg.jpg"
+              ? `translateY(${isMobile ? 10 : 20}px) scale(1.8)`
+              : "none",
             transformOrigin: "50% 20%",
           }}
         />
