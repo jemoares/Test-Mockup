@@ -634,114 +634,109 @@
     "meta": "15 Nov 2026 • 3 min read",
     "heroImage": "bts-the-iconic-hero.jpg"
   },
-  "sections": [
-    {
-      "type": "heading",
-      "content": "Under the hood at THE ICONIC"
-    },
-    {
-      "type": "paragraph",
-      "dropCap": "I",
-      "content": "n July, at our first Operations Leaders Velocity Summit, our industry hosts Mick Bunt and Kieran Boyce put a simple question to around 120 Ops leaders in the room. If you could get under the hood of one retailer and see how they fulfil, who would it be?"
-    },
-    {
-      "type": "paragraph",
-      "content": "The answer was overwhelming, in the room and again in the survey afterwards: THE ICONIC."
-    },
-    {
-      "type": "paragraph",
-      "content": "It’s not hard to see why. THE ICONIC keeps raising the bar on delivery, most recently with DoorDash delivery for customers in metro Sydney, and early signs are strong."
-    },
-    {
-      "type": "paragraph",
-      "content": "In late October, we took a group of retailers through their Yennora fulfilment centre."
-    },
-    {
-      "type": "paragraph",
-      "content": "The best ideas for this series come from the people in it. Ops leaders want to see how others work at scale, and a few hours on someone else’s floor often answers questions a summit session can’t."
-    },
-    {
-      "type": "heading",
-      "content": "A tour where no one was stuck at the back"
-    },
-    {
-      "type": "quote",
-      "content": "You can invest in the best technology in the world, but it's the people who ultimately make an operation successful. What Sue and her team have built at THE ICONIC is a great example of that. You could see the investment in their people, the ownership across the warehouse and the genuine commitment to continuous improvement. That's what makes an operation like this so impressive.",
-      "attribution": "Mon Larsen, Head of Sales &amp; Partnerships at <a href=\"https://www.starshipit.com\" target=\"_blank\" rel=\"noopener noreferrer\">Starshipit</a>"
-    },
-    {
-      "type": "paragraph",
-      "content": "We’ve run some great tours this year, at Shiperoo, The Winning Group and Culture Kings. This one was different, and the difference was in how Sue Wood, THE ICONIC’s Director of Operations, set it up."
-    },
-    {
-      "type": "paragraph",
-      "content": "Around 30 retailers joined us, from pure play ecommerce to store-based businesses. Rather than one big group shuffling between stations, Sue brought her team in to lead groups of four or five. Each tour ran for about an hour and a half."
-    },
-    {
-      "type": "paragraph",
-      "content": "No one was stuck at the back. Everyone could see, and everyone could ask the questions they actually came with."
-    },
-    {
-      "type": "paragraph",
-      "content": "That format tells you a lot about a leadership team. Sue trusted her people to walk other retailers through their own operation and share what they know. The knowledge doesn’t sit with one or two people at COO or director level. It’s spread across the team, and they’re proud to share it."
-    },
-    {
-      "type": "heading",
-      "content": "What you could see on the floor"
-    },
-    {
-      "type": "paragraph",
-      "content": "I was in Sue’s group. Sue knew the names of everyone on the floor, and there were a lot of them. Whatever we asked, she had the answer."
-    },
-    {
-      "type": "paragraph",
-      "content": "The site was busy but calm. People knew what they were working on, where the operation is at and where it’s heading. You could see how the teams are run and how they’re incentivised, and it showed in the work."
-    },
-    {
-      "type": "paragraph",
-      "content": "Mick summed it up well afterwards. You can read a culture by how the floor reacts when senior leaders walk through. Do people scramble to look busy, or keep doing their job and say g’day? At THE ICONIC it was the latter. Sue runs the operation in a clear order: safety, service, then cost. People first, and the results follow."
-    },
-    {
-      "type": "heading",
-      "content": "A sense check before peak"
-    },
-    {
-      "type": "paragraph",
-      "content": "After the tour, THE ICONIC looked after us with morning tea and we sat down together for an open, peer-led conversation. Mick and Kieran did a great job driving the conversation."
-    },
-    {
-      "type": "paragraph",
-      "content": "Retailers brought their real challenges: managing teams through volume, incentives, returns, what’s working and what isn’t. Sue and her team answered everything openly, including what they’re still working on."
-    },
-    {
-      "type": "paragraph",
-      "content": "With peak season about to hit, the timing was right. It was a chance to sense check plans against a business that handles serious fulfillment volume every day, and to hear from peers facing the same pressure."
-    },
-    {
-      "type": "heading",
-      "content": "Thank you"
-    },
-    {
-      "type": "paragraph",
-      "content": "THE ICONIC has supported NORA across many of our events, and plenty of their leaders were in the room at the Velocity Summit. It was a pleasure to take that relationship onto their floor."
-    },
-    {
-      "type": "paragraph",
-      "content": "Thank you to Rostin and Sue and to all of the team, who were brilliant. They gave us half a day, a lot of honest answers and a genuinely warm welcome."
-    },
-    {
-      "type": "paragraph",
-      "content": "Thank you to Mick and Kieran for their ongoing commitment to this community, and to our series partner <a href=\"https://www.starshipit.com/\" style=\"color:inherit;text-decoration:underline\">Starshipit</a> and supporting partner <a href=\"https://www.descartes.com/\" style=\"color:inherit;text-decoration:underline\">Descartes</a>, who make programs like this possible."
-    },
-    {
-      "type": "paragraph",
-      "content": "And thank you to every retailer who turned up, asked questions and gave their time. That’s what makes this community work."
-    },
-    {
-      "type": "paragraph",
-      "content": "Where should we go next? We’d love to hear from you: <a href=\"mailto:gareth@nora.org.au\" style=\"color:inherit;text-decoration:underline\">gareth@nora.org.au</a>"
-    }
-  ]
+    "sections": [
+      {
+        "type": "heading",
+        "content": "Under the hood at THE ICONIC"
+      },
+      {
+        "type": "paragraph",
+        "dropCap": "I",
+        "content": "In July, at our first Operations Leaders Velocity Summit, our industry hosts Mick Bunt and Kieran Boyce put a simple question to around 120 Ops leaders in the room. If you could get under the hood of one retailer and see how they fulfil, who would it be?"
+      },
+      {
+        "type": "paragraph",
+        "content": "The answer was overwhelming, in the room and again in the survey afterwards: THE ICONIC."
+      },
+      {
+        "type": "paragraph",
+        "content": "It’s not hard to see why. THE ICONIC keeps raising the bar on delivery, most recently with DoorDash delivery for customers in metro Sydney, and early signs are strong."
+      },
+      {
+        "type": "paragraph",
+        "content": "In late October, we took a group of retailers through their Yennora fulfilment centre."
+      },
+      {
+        "type": "paragraph",
+        "content": "The best ideas for this series come from the people in it. Ops leaders want to see how others work at scale, and a few hours on someone else’s floor often answers questions a summit session can’t."
+      },
+      {
+        "type": "heading",
+        "content": "A tour where no one was stuck at the back"
+      },
+      {
+        "type": "paragraph",
+        "content": "We’ve run some great tours this year, at Shiperoo, The Winning Group and Culture Kings. This one was different, and the difference was in how Sue Wood, THE ICONIC’s Director of Operations, set it up."
+      },
+      {
+        "type": "paragraph",
+        "content": "Around 30 retailers joined us, from pure play ecommerce to store-based businesses. Rather than one big group shuffling between stations, Sue brought her team in to lead groups of four or five. Each tour ran for about an hour and a half."
+      },
+      {
+        "type": "paragraph",
+        "content": "No one was stuck at the back. Everyone could see, and everyone could ask the questions they actually came with."
+      },
+      {
+        "type": "paragraph",
+        "content": "That format tells you a lot about a leadership team. Sue trusted her people to walk other retailers through their own operation and share what they know. The knowledge doesn’t sit with one or two people at COO or director level. It’s spread across the team, and they’re proud to share it."
+      },
+      {
+        "type": "heading",
+        "content": "What you could see on the floor"
+      },
+      {
+        "type": "paragraph",
+        "content": "I was in Sue’s group. Sue knew the names of everyone on the floor, and there were a lot of them. Whatever we asked, she had the answer."
+      },
+      {
+        "type": "paragraph",
+        "content": "The site was busy but calm. People knew what they were working on, where the operation is at and where it’s heading. You could see how the teams are run and how they’re incentivised, and it showed in the work."
+      },
+      {
+        "type": "paragraph",
+        "content": "Mick summed it up well afterwards. You can read a culture by how the floor reacts when senior leaders walk through. Do people scramble to look busy, or keep doing their job and say g’day? At THE ICONIC it was the latter. Sue runs the operation in a clear order: safety, service, then cost. People first, and the results follow."
+      },
+      {
+        "type": "heading",
+        "content": "A sense check before peak"
+      },
+      {
+        "type": "paragraph",
+        "content": "After the tour, THE ICONIC looked after us with morning tea and we sat down together for an open, peer-led conversation. Mick and Kieran did a great job driving the conversation."
+      },
+      {
+        "type": "paragraph",
+        "content": "Retailers brought their real challenges: managing teams through volume, incentives, returns, what’s working and what isn’t. Sue and her team answered everything openly, including what they’re still working on."
+      },
+      {
+        "type": "paragraph",
+        "content": "With peak season about to hit, the timing was right. It was a chance to sense check plans against a business that handles serious fulfillment volume every day, and to hear from peers facing the same pressure."
+      },
+      {
+        "type": "heading",
+        "content": "Thank you"
+      },
+      {
+        "type": "paragraph",
+        "content": "THE ICONIC has supported NORA across many of our events, and plenty of their leaders were in the room at the Velocity Summit. It was a pleasure to take that relationship onto their floor."
+      },
+      {
+        "type": "paragraph",
+        "content": "Thank you to Rostin and Sue and to all of the team, who were brilliant. They gave us half a day, a lot of honest answers and a genuinely warm welcome."
+      },
+      {
+        "type": "paragraph",
+        "content": "Thank you to Mick and Kieran for their ongoing commitment to this community, and to our series partner Starshipit and supporting partner Descartes, who make programs like this possible."
+      },
+      {
+        "type": "paragraph",
+        "content": "And thank you to every retailer who turned up, asked questions and gave their time. That’s what makes this community work."
+      },
+      {
+        "type": "paragraph",
+        "content": "Where should we go next? We’d love to hear from you: <a href=\"mailto:gareth@nora.org.au\" style=\"color:inherit;text-decoration:underline\">gareth@nora.org.au</a>"
+      }
+    ]
 },
 
   "article9": {
