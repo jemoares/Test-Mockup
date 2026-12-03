@@ -6,6 +6,7 @@ import {
   EDITORIAL_ARTICLES_FEATURED_POV,
   EDITORIAL_ARTICLES_1,
   EDITORIAL_ARTICLES_INTELLIGENCE,
+  EDITORIAL_ARTICLES_BEHIND_SCENES,
 } from "./constants";
 
 
@@ -16,6 +17,7 @@ const BACK_LABELS: Record<string, string> = {
   "/channel/in-collaboration": "In collaboration",
   "/channel/the-intelligence-unit": "The intelligence unit",
   "/channel/featured-pov": "Featured POV",
+  "/channel/behind-the-scenes": "Behind the scenes",
 };
 
 // Articles that live inside a channel resolve back to that channel's label.
@@ -25,6 +27,10 @@ for (const a of EDITORIAL_ARTICLES_1) {
 }
 for (const a of EDITORIAL_ARTICLES_INTELLIGENCE) {
   if (a.href) OWNING_CHANNEL[a.href.replace(/\/+$/, "")] = "The intelligence unit";
+}
+
+for (const a of EDITORIAL_ARTICLES_BEHIND_SCENES) {
+  if (a.href) OWNING_CHANNEL[a.href.replace(/\/+$/, "")] = "Behind the scenes";
 }
 
 const norm = (p: string) => p.replace(/\/+$/, "") || "/";

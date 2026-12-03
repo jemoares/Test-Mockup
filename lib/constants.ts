@@ -60,9 +60,9 @@ export const FOUR_CHANNELS: Channel[] = [
   },
   {
     number: "04",
-    title: "Behind the scenes at THE ICONIC",
+    title: "Behind the scenes",
     image: "bts-the-iconic",
-    href: "/article/behind-the-scenes-at-the-iconic",
+    href: "/channel/behind-the-scenes",
   },
 ];
 
@@ -86,9 +86,9 @@ export const CHANNELS = [
     height2: 2500,
   },
   {
-    slug: "/article/behind-the-scenes-at-the-iconic",
-    title: "Behind the scenes at THE ICONIC",
-    height1: 2100,
+    slug: "/channel/behind-the-scenes",
+    title: "Behind the scenes",
+    height1: 2000,
     height2: 1500,
   },
   // {
@@ -293,6 +293,28 @@ export const EDITORIAL_ARTICLES_FEATURED_POV: GCard[] = [
     textColor: "white",
   },
 ];
+export const EDITORIAL_ARTICLES_BEHIND_SCENES: GCard[] = [
+  {
+    kind: "tall",
+    left: 0,
+    top: 0,
+    blurb: "A little behind-the-scenes magic...",
+    title: "Behind the scenes at NORA",
+    href: "/article/behind-the-scenes-at-nora",
+    image: "behind-the-scenes-tall.jpg",
+    date: "2026-09-08T00:00:00Z",
+    
+  },
+  {
+    kind: "tall",
+    left: 0,
+    top: 0,
+    blurb: "In late October, NORA took around 30 retailers through THE ICONIC’s Yennora fulfilment centre.",
+    title: "Behind the scenes at THE ICONIC",
+    href: "/article/behind-the-scenes-at-the-iconic",
+    image: "bts-the-iconic-hero.jpg",
+  },
+];
 
 export const EDITORIAL_ARTICLES_1: GCard[] = [
   {
@@ -370,6 +392,7 @@ export const EDITORIAL_ARTICLES_1: GCard[] = [
     image: "Ops-Summit-Tile.jpg",
     date: "2026-11-17T00:00:00Z",
     author: "Kieran Boyce, Retail Fulfillment & Digital Operations Lead, MECCA",
+    
   },
   {
     kind: "wide",

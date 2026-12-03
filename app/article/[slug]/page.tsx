@@ -29,7 +29,9 @@ const ARTICLES = [
   {slug: "the-great-retail-decoupling", title: "The Great Retail Decoupling", contentKey: "article17"},
   {slug: "the-state-of-ai-in-retail", title: "The State of AI in Retail", contentKey: "article18"},
   { slug: "the-great-retail-addiction", title: "The great retail addiction: renting customers instead of owning demand", contentKey: "article19" },
-  { slug: "bridging-worlds-to-thrive", title: "Bridging worlds to thrive", contentKey: "article20" }
+  { slug: "bridging-worlds-to-thrive", title: "Bridging worlds to thrive", contentKey: "article20" },
+  { slug: "behind-the-scenes-at-nora", title: "Behind the Scenes at NORA", contentKey: "article21" }
+
 ];
 
 export function generateStaticParams() {

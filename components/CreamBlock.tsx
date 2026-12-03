@@ -15,6 +15,7 @@ import {
   EDITORIAL_ARTICLES,
   EDITORIAL_ARTICLES_1,
   EDITORIAL_ARTICLES_FEATURED_POV,
+  EDITORIAL_ARTICLES_BEHIND_SCENES,
   EDITORIAL_ARTICLES_INTELLIGENCE,
   GCard,
   FOUR_CHANNELS,
@@ -304,7 +305,10 @@ export function ChannelsPinned() {
                 {FOUR_CHANNELS.map((c, i) => (
                   <div
                     key={i}
-                    style={{ flex: "0 0 auto", marginTop: i % 2 === 1 ? r(132) : 0 }}
+                    style={{
+                      flex: "0 0 auto",
+                      marginTop: i === 3 ? 0 : i % 2 === 1 ? r(132) : 0,
+                    }}
                   >
                     <ChannelCard channel={c} />
                   </div>
@@ -344,6 +348,8 @@ function ChannelCard({ channel }: { channel: Channel }) {
   const isIconicCard = channel.title
     .toLowerCase()
     .includes("the iconic");
+  const isBehindTheScenesCard =
+  channel.href === "/channel/behind-the-scenes";
   return (
     <Link href={channel.href} style={{ "textDecoration": "none" }}>
       <div style={{ display: "flex", 
@@ -385,35 +391,46 @@ function ChannelCard({ channel }: { channel: Channel }) {
             zIndex: 1,
           }}
           >
-      {isMobile && isIconicCard ? (
-        <>
-        <span style={{ display: "block", whiteSpace: "nowrap" }}>
-          Behind the scenes at
-        </span>
-
-        <span style={{ display: "block", whiteSpace: "nowrap" }}>
-          THE ICONIC
-          <Arrow
-            width={42}
-            style={{
-              color: "#fff",
-              display: "inline-block",
-              verticalAlign: "middle",
-              marginLeft: r(5),
-            }}
-            isMobile={false}
-          />
-        </span>
-      </>
-    ) : (
-      <>
-        {channel.title}{" "}
-        <Arrow
-          style={{ color: "#fff", verticalAlign: "middle", marginLeft: r(8) }}
-          isMobile={isMobile}
-        />
-      </>
-    )}
+{isMobile && isBehindTheScenesCard ? (
+  <span style={{ whiteSpace: "nowrap" }}>
+    {channel.title}{" "}
+    <Arrow
+      style={{
+        color: "#fff",
+        verticalAlign: "middle",
+        marginLeft: r(8),
+      }}
+      isMobile={isMobile}
+    />
+  </span>
+) : isMobile && isIconicCard ? (
+          <>
+            <span style={{ display: "block", whiteSpace: "nowrap" }}>
+              Behind the scenes at
+            </span>
+            <span style={{ display: "block", whiteSpace: "nowrap" }}>
+              THE ICONIC
+              <Arrow
+                width={42}
+                style={{
+                  color: "#fff",
+                  display: "inline-block",
+                  verticalAlign: "middle",
+                  marginLeft: r(5),
+                }}
+                isMobile={false}
+              />
+            </span>
+          </>
+        ) : (
+          <>
+            {channel.title}{" "}
+            <Arrow
+              style={{ color: "#fff", verticalAlign: "middle", marginLeft: r(8) }}
+              isMobile={isMobile}
+            />
+          </>
+        )}
   </span>
         </div>
       </div>
@@ -552,6 +569,9 @@ export function EditorialSection({ title, article }: { title: string, article: b
             if (title === "The intelligence unit")
               return EDITORIAL_ARTICLES_INTELLIGENCE;
 
+            if (title === "Behind the scenes")
+              return EDITORIAL_ARTICLES_BEHIND_SCENES;
+
             return EDITORIAL_ARTICLES_1;
           })();
 
@@ -572,7 +592,7 @@ export function EditorialSection({ title, article }: { title: string, article: b
                 {col.map((card, i) => (
                   <FadeUp key={"e" + colIndex + "-" + i} amount={0.2} delay={i * 0.1}>
                     <Link href={card.href || "#"} style={{ textDecoration: "none"}}>
-                      <ArticleCard kind={card.kind} blurb={card.blurb} caption={card.caption} image={card.image} title={card.title} href={card.href} color={card.color} author={card.author} date={card.date} textColor={card.textColor} />
+                      <ArticleCard kind={card.kind} blurb={card.blurb} caption={card.caption} image={card.image} title={card.title} href={card.href} color={card.color} author={card.author} date={card.date} textColor={card.textColor} behindTheScenesStyle={title === "Behind the scenes"} />
                     </Link>
                   </FadeUp>
                 ))}
@@ -584,7 +604,7 @@ export function EditorialSection({ title, article }: { title: string, article: b
                   <div style={{ width: `calc((100% - ${r(24)}) / 2)` }}>
                     <FadeUp amount={0.2} delay={0}>
                       <Link href={centeredLast.href || "#"} style={{ textDecoration: "none"}}>
-                        <ArticleCard kind={centeredLast.kind} blurb={centeredLast.blurb} caption={centeredLast.caption} image={centeredLast.image} title={centeredLast.title} href={centeredLast.href} color={centeredLast.color} author={centeredLast.author} date={centeredLast.date} textColor={centeredLast.textColor} />
+                        <ArticleCard kind={centeredLast.kind} blurb={centeredLast.blurb} caption={centeredLast.caption} image={centeredLast.image} title={centeredLast.title} href={centeredLast.href} color={centeredLast.color} author={centeredLast.author} date={centeredLast.date} textColor={centeredLast.textColor} behindTheScenesStyle={title === "Behind the scenes"} />
                       </Link>
                     </FadeUp>
                   </div>
@@ -614,7 +634,8 @@ function ArticleCard({
   color,
   author,
   date,
-  textColor
+  textColor,
+  behindTheScenesStyle = false,
 }: {
   kind: "tall" | "wide";
   blurb: string;
@@ -626,15 +647,19 @@ function ArticleCard({
   author?: string;
   date?: string;
   textColor?: string;
+  behindTheScenesStyle?: boolean;
 }) {
   const isMobile = useIsMobile();
   const tall = isMobile ? false : kind === "tall";
   let aspectRatio: string;
-  if(isMobile) {
-    aspectRatio = tall ? "3 / 4" : "3 / 5"; // Portrait vs Landscape
-  } else {
-    aspectRatio = tall ? "3 / 4" : "3 / 3"; // Portrait vs Landscape
-  }
+    if (behindTheScenesStyle) {
+      aspectRatio = "3 / 4";
+    } else if (isMobile) {
+      aspectRatio = tall ? "3 / 4" : "3 / 5";
+    } else {
+      aspectRatio = tall ? "3 / 4" : "3 / 3";
+    }
+  
   const articleDate = date ? DateTime.fromISO(date).toFormat("dd MMMM @ t") : DateTime.now().toFormat("dd MMMM @ t")
 
   return (
@@ -645,11 +670,13 @@ function ArticleCard({
           position: "relative",
           background: image ? undefined : color,
           color: textColor ? textColor : "white",
-          aspectRatio: aspectRatio,
+          aspectRatio: behindTheScenesStyle ? "3 / 4" : aspectRatio,
           width: "100%",
-          backgroundColor: color, // Inner white matting
-          boxShadow: `0 ${r(10)} ${r(20)} rgba(0, 0, 0, 0.15), 0 ${r(3)} ${r(6)} rgba(0, 0, 0, 0.10)`, // Soft wall drop-shadow
-          padding: `${r(10)} ${r(24)}`, // White spacing around the picture
+          boxShadow: behindTheScenesStyle
+            ? "none"
+            : `0 ${r(10)} ${r(20)} rgba(0, 0, 0, 0.15), 0 ${r(3)} ${r(6)} rgba(0, 0, 0, 0.10)`,
+          padding: behindTheScenesStyle ? 0 : `${r(10)} ${r(24)}`,
+          backgroundColor: behindTheScenesStyle ? "#000" : color,
           boxSizing: "border-box",
           display: "flex",
           flexDirection: "column",
@@ -661,7 +688,14 @@ function ArticleCard({
             <img
               src={asset(`/assets/${image}`)}
               alt=""
-              style={{ width: "100%", height: "100%", objectFit: "cover", position: "absolute", inset: 0 }}
+              style={{
+                width: "100%",
+                height: behindTheScenesStyle ? "80%" : "100%",
+                objectFit: "cover",
+                position: "absolute",
+                top: 0,
+                left: 0,
+              }}
             />
             <div
               aria-hidden
@@ -673,46 +707,73 @@ function ArticleCard({
           </>
         )}
         {/* Content wrapper, now using flexbox for vertical stacking */}
-        <div style={{ 
-          position: "absolute", 
-          inset: 0,
-          zIndex: 1, 
-          display: "flex", 
-          flexDirection: "column",
-          paddingBottom: isMobile ? r(30) : r(20),
-          paddingLeft: isMobile ? r(50) : r(20),
-          gap: isMobile ? r(10) : r(0) }}>
-          <div style={{ flex: "0 0 auto", marginTop: isMobile ? r(50) : r(15)}}>
+        <div style={
+          behindTheScenesStyle
+            ? {
+                position: "absolute",
+                left: 0,
+                right: 0,
+                top: "80%",
+                bottom: 0,
+                zIndex: 1,
+                display: "flex",
+                flexDirection: "column",
+                justifyContent: "center",
+                padding: isMobile
+                  ? `${r(15)} ${r(30)}`
+                  : `${r(10)} ${r(20)}`,
+                background: "#000",
+                color: "#fff",
+              }
+            : {
+                position: "absolute",
+                inset: 0,
+                zIndex: 1,
+                display: "flex",
+                flexDirection: "column",
+                paddingBottom: isMobile ? r(30) : r(20),
+                paddingLeft: isMobile ? r(50) : r(20),
+                gap: isMobile ? r(10) : r(0),
+              }
+        }>
+        {!behindTheScenesStyle && (
+          <div style={{ flex: "0 0 auto", marginTop: isMobile ? r(50) : r(15) }}>
             <span
-              className="font-caveat" 
-              style={{ 
-                fontSize: isMobile ? r(40) : r(20), 
-                lineHeight: isMobile ? r(60) : r(30), 
-                color: textColor ?? "white", 
+              className="font-caveat"
+              style={{
+                fontSize: isMobile ? r(40) : r(20),
+                lineHeight: isMobile ? r(60) : r(30),
+                color: textColor ?? "white",
                 marginBottom: isMobile ? r(60) : r(20),
               }}
             >
               {articleDate}
             </span>
           </div>
+        )}
           <div style={{ flex: "1 1 auto", display: "flex", flexDirection: "column", justifyContent: "center" }}>
             <h3
-              className="font-ivy" 
-              style={{ 
-                fontSize: isMobile ? r(50) : r(20), 
-                lineHeight: isMobile ? "100%" : "100%", 
-                width: isMobile ? r(350) : r(200),
-                fontWeight: 400, 
-                whiteSpace: "pre-line",
-              }}
-            >
+              className="font-ivy"
+                style={{
+                  fontSize: behindTheScenesStyle
+                    ? isMobile ? r(50) : r(28)
+                    : isMobile ? r(50) : r(20),
+                  lineHeight: "100%",
+                  width: behindTheScenesStyle
+                    ? "100%"
+                    : isMobile ? r(350) : r(200),
+                  fontWeight: 400,
+                  whiteSpace: "pre-line",
+                  color: behindTheScenesStyle ? "#fff" : undefined,
+                }}
+              >
               {title === "The future of shopping might look a lot like its past"
               ? isMobile
                 ? "The future of\nshopping\nmight look a lot\nlike its past"
                 : "The future of shopping\nmight look a lot like\nits past"
               : title}
             </h3>
-            {author && <span
+            {!behindTheScenesStyle && author && <span
               className="font-inter" 
               style={{ 
                 fontSize: isMobile ? r(30) : r(13.2), 
@@ -726,32 +787,42 @@ function ArticleCard({
               {(author.includes("In collaboration")) ? `${author}` : `By ${author}`}
             </span>
             }
-            <div
-              aria-hidden
-              style={{ 
-                width: isMobile ? r(100) : r(50), 
-                height: r(2), 
-                background: textColor ?? "white", 
-                marginTop: r(20),
-                marginBottom: r(20), 
-              }}
-            />
-            <p
-              className="font-inter"
-              style={{ 
-                fontSize: isMobile ? r(35) : r(13), 
-                lineHeight: isMobile ? "100%" : "100%", 
-                width: isMobile ? r(300) : r(150), 
-                letterSpacing: r(0.28),
-                whiteSpace: "pre-line",
-              }}
-            >
-              {blurb}
-            </p>
+              {!behindTheScenesStyle && (
+                <div
+                  aria-hidden
+                  style={{
+                    width: isMobile ? r(100) : r(50),
+                    height: r(2),
+                    background: textColor ?? "white",
+                    marginTop: r(20),
+                    marginBottom: r(20),
+                  }}
+                />
+              )}
+              {!behindTheScenesStyle && (
+                <p
+                  className="font-inter"
+                  style={{
+                    fontSize: isMobile ? r(35) : r(13),
+                    lineHeight: isMobile ? "100%" : "100%",
+                    width: isMobile ? r(300) : r(150),
+                    letterSpacing: r(0.28),
+                    whiteSpace: "pre-line",
+                  }}
+                >
+                  {blurb}
+                </p>
+              )}
           </div>
-          <Arrow isMobile={isMobile} style={{ 
-            color: textColor ?? "#fff",
-            flex: "0 0 auto" }} />
+            {!behindTheScenesStyle && (
+              <Arrow
+                isMobile={isMobile}
+                style={{
+                  color: textColor ?? "#fff",
+                  flex: "0 0 auto",
+                }}
+              />
+            )}
         </div>
       </div>
     </div>
