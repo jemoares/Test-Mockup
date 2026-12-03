@@ -181,7 +181,7 @@ export function Hero() {
             delay={1}
             style={{ position: "absolute", left: isMobile ? r(20) : r(59), top: isMobile ? r(1500) : r(600) }}
           >
-          <ReadLink href="/article/the-future-of-shopping-might-look-a-lot-like-its-past?from=home" style={{ position: "absolute",left: isMobile ? r(60) : 0, top: isMobile? r(0) : r(18), fontSize: isMobile ? r(50) : undefined}} isMobile={isMobile} />          </Reveal>
+          <ReadLink href="/article/the-future-of-shopping-might-look-a-lot-like-its-past" style={{ position: "absolute",left: isMobile ? r(60) : 0, top: isMobile? r(0) : r(18), fontSize: isMobile ? r(50) : undefined}} isMobile={isMobile} />          </Reveal>
 
         </div>
       </section>

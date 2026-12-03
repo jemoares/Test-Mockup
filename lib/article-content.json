@@ -1058,7 +1058,7 @@
     ],
     "webinarButton": {
       "label": "Watch the on-demand webinar",
-      "url": "#"
+      "url": "https://goldcast.ondemand.goldcast.io/on-demand/e3ad6ae7-9e8e-4213-8344-6d91dfbc416e?locale=pnapac&aud=ohro&stage=edu&assettype=wb&productfocus=hcm&utm_source=NORA"
     }
   },
   "sections": [
@@ -1180,7 +1180,7 @@
     },
     {
       "type": "paragraph",
-      "content": "<a class=\"article-button\" target=\"_blank\" href=\"#\">Watch the on-demand webinar</a>"
+      "content": "<a class=\"article-button\" target=\"_blank\" href=\"https://goldcast.ondemand.goldcast.io/on-demand/e3ad6ae7-9e8e-4213-8344-6d91dfbc416e?locale=pnapac&aud=ohro&stage=edu&assettype=wb&productfocus=hcm&utm_source=NORA\">Watch the on-demand webinar</a>"
     }
   ]
 },

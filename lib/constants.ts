@@ -178,7 +178,7 @@ export const EDITORIAL_ARTICLES: GCard[] = [
     blurb:
       "As live selling gains momentum in Australia, Whatnot's Alex McCauley believes the next evolution...",
     title: "The future of shopping might look a lot like its past",
-    href: "/article/the-future-of-shopping-might-look-a-lot-like-its-past?from=home",
+    href: "/article/the-future-of-shopping-might-look-a-lot-like-its-past",
     author: "",
     image: "Whatnot-Tile.jpg",
     date: "2026-11-09T00:00:00Z",
@@ -260,7 +260,7 @@ export const EDITORIAL_ARTICLES_FEATURED_POV: GCard[] = [
     blurb:
       "As live selling gains momentum in Australia, Whatnot's Alex McCauley believes the next evolution...",
     title: "The future of shopping might look a lot like its past",
-    href: "/article/the-future-of-shopping-might-look-a-lot-like-its-past?from=home",
+    href: "/article/the-future-of-shopping-might-look-a-lot-like-its-past",
     author: "",
     image: "Whatnot-Tile.jpg",
     date: "2026-11-09T00:00:00Z",
@@ -331,6 +331,7 @@ export const EDITORIAL_ARTICLES_1: GCard[] = [
     image: "Workday-Tile.jpg",
     date: "2026-11-02T00:00:00Z",
     author: "In collaboration with Workday",
+    textColor: "white"
   },
     {
     kind: "wide",
@@ -356,7 +357,8 @@ export const EDITORIAL_ARTICLES_1: GCard[] = [
     href: "/article/ai-is-about-to-expose-retails-dirty-little-secret",
     image: "Annexa-Tile.jpg",
     date: "2026-11-07T00:00:00Z",
-    author: "In collaboration with Annexa"
+    author: "In collaboration with Annexa",
+    textColor: "white"
   },
   {
     kind: "wide",
@@ -393,6 +395,7 @@ export const EDITORIAL_ARTICLES_1: GCard[] = [
     image: "Ops-Summit-Tile.jpg",
     date: "2026-11-17T00:00:00Z",
     author: "Kieran Boyce, Retail Fulfillment & Digital Operations Lead, MECCA",
+    textColor: "white"
     
   },
   {
@@ -407,6 +410,7 @@ export const EDITORIAL_ARTICLES_1: GCard[] = [
     author: "In collaboration with Feedonomics",
     image: "Complexity-Economy-Tile.jpg",
     date: "2026-06-10T00:00:00Z",
+    textColor: "white"
   },
 ];
 
