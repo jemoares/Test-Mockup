@@ -230,19 +230,27 @@ export function Hero({ content }: { content: any }) {
                 background: isBirdeyeArticle ? "#fff" : "transparent",
               }}
             >
-          {content.hero.heroImage ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
-              src={A(content.hero.heroImage)}
-              alt={content.hero.videoAlt || ""}
-              style={{
-                width: isBirdeyeArticle ? "90%" : "100%",
-                height: "auto",
-                objectFit: "contain",
-                display: "block",
-                margin: isBirdeyeArticle ? "0 auto" : 0,
-              }}
-            />
+              {content.hero.heroImage ? (
+              <RevealImg
+                delay={0.15}
+                duration={1.2}
+                style={{
+                  width: isBirdeyeArticle ? "90%" : "100%",
+                  margin: "0 auto",
+                }}
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={A(content.hero.heroImage)}
+                  alt={content.hero.videoAlt || ""}
+                  style={{
+                    width: "100%",
+                    height: "auto",
+                    objectFit: "contain",
+                    display: "block",
+                  }}
+                />
+              </RevealImg>
           ) : content.hero.videoWebm || content.hero.videoMp4 ? (
             <video autoPlay muted loop playsInline preload="auto" style={{ width: "100%", height: "auto", display: "block" }}>
               {content.hero.videoWebm && <source src={A(content.hero.videoWebm)} type="video/webm" />}
