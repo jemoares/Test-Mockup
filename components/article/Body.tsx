@@ -58,8 +58,13 @@ export function Body({ content }: { content?: any }) {
 
   return (
     <Band z={2} background={COLORS.navy}>
+      <style jsx global>{`
+        .article-body-content a {
+          color: #CD51FF;
+        }
+      `}</style>
       {/* Left article column — flows top-to-bottom ------------------------- */}
-      <div
+      <div className="article-body-content"
         style={{
           paddingTop: r(100), // Use padding-top instead of absolute top
           paddingLeft: isMobile ? "clamp(18px, 5vw, 24px)" : r(100),

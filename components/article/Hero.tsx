@@ -186,6 +186,8 @@ export function Hero({ content }: { content: any }) {
             {content.hero.webinarButton && (
               <a
                 href={content.hero.webinarButton.url || "#"}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="font-inter"
                 style={{
                   display: "inline-block",

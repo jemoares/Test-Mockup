@@ -215,10 +215,18 @@ p {
   background-color: white;
   color: #0B0B2F !important;
 }
+.article-body-content a,
+.article-body-content a:visited,
+.article-body-content a:hover,
+.article-body-content a:active {
+  color: #CD51FF !important;
+}
+
 
 @media (max-width: 768px) {
   .article-button {
     /* This value is based on other mobile buttons, resulting in a font size of ~16px on a 375px wide screen. */
     font-size: 2.5rem;
   }
+  
 }
