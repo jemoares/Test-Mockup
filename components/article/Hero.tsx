@@ -226,7 +226,7 @@ export function Hero({ content }: { content: any }) {
               style={{
                 width: "100%",
                 marginTop: r(50),
-                paddingBottom: isBirdeyeArticle ? r(50) : 0,
+                paddingBottom: r(50),
                 background: isBirdeyeArticle ? "#fff" : "transparent",
               }}
             >
@@ -235,7 +235,7 @@ export function Hero({ content }: { content: any }) {
                 delay={0.15}
                 duration={1.2}
                 style={{
-                  width: isBirdeyeArticle ? "90%" : "100%",
+                  width: "90%",
                   margin: "0 auto",
                 }}
               >
