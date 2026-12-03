@@ -298,6 +298,15 @@ export const EDITORIAL_ARTICLES_BEHIND_SCENES: GCard[] = [
     kind: "tall",
     left: 0,
     top: 0,
+    blurb: "In late October, NORA took around 30 retailers through THE ICONIC’s Yennora fulfilment centre.",
+    title: "Behind the scenes at THE ICONIC",
+    href: "/article/behind-the-scenes-at-the-iconic",
+    image: "bts-the-iconic-hero.jpg",
+  },
+  {
+    kind: "wide",
+    left: 0,
+    top: 0,
     blurb: "A little behind-the-scenes magic...",
     title: "Behind the scenes at NORA",
     href: "/article/behind-the-scenes-at-nora",
@@ -305,15 +314,7 @@ export const EDITORIAL_ARTICLES_BEHIND_SCENES: GCard[] = [
     date: "2026-09-08T00:00:00Z",
     
   },
-  {
-    kind: "tall",
-    left: 0,
-    top: 0,
-    blurb: "In late October, NORA took around 30 retailers through THE ICONIC’s Yennora fulfilment centre.",
-    title: "Behind the scenes at THE ICONIC",
-    href: "/article/behind-the-scenes-at-the-iconic",
-    image: "bts-the-iconic-hero.jpg",
-  },
+
 ];
 
 export const EDITORIAL_ARTICLES_1: GCard[] = [

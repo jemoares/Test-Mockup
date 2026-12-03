@@ -17,6 +17,8 @@ export function Hero({ content }: { content: any }) {
   const router = useRouter();
   const backLabel = useBackLabel(false);
   const { height } = BANDS.hero;
+  const isBirdeyeArticle =
+  content.hero.headline === "Who recommends your brand when AI does the shopping?";
 
   return (
     <Band
@@ -220,13 +222,26 @@ export function Hero({ content }: { content: any }) {
 
       {/* Hero image — stacked below the text on mobile, full-bleed so it fits the sides. */}
       {isMobile ? (
-        <div style={{ width: "100%", marginTop: r(50) }}>
+            <div
+              style={{
+                width: "100%",
+                marginTop: r(50),
+                paddingBottom: isBirdeyeArticle ? r(50) : 0,
+                background: isBirdeyeArticle ? "#fff" : "transparent",
+              }}
+            >
           {content.hero.heroImage ? (
             // eslint-disable-next-line @next/next/no-img-element
             <img
               src={A(content.hero.heroImage)}
               alt={content.hero.videoAlt || ""}
-              style={{ width: "100%", height: "auto", objectFit: "contain", display: "block" }}
+              style={{
+                width: isBirdeyeArticle ? "90%" : "100%",
+                height: "auto",
+                objectFit: "contain",
+                display: "block",
+                margin: isBirdeyeArticle ? "0 auto" : 0,
+              }}
             />
           ) : content.hero.videoWebm || content.hero.videoMp4 ? (
             <video autoPlay muted loop playsInline preload="auto" style={{ width: "100%", height: "auto", display: "block" }}>

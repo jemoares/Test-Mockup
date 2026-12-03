@@ -307,7 +307,7 @@ export function ChannelsPinned() {
                     key={i}
                     style={{
                       flex: "0 0 auto",
-                      marginTop: i === 3 ? 0 : i % 2 === 1 ? r(132) : 0,
+                      marginTop: i % 2 === 1 ? r(132) : 0,
                     }}
                   >
                     <ChannelCard channel={c} />
@@ -652,13 +652,12 @@ function ArticleCard({
   const isMobile = useIsMobile();
   const tall = isMobile ? false : kind === "tall";
   let aspectRatio: string;
-    if (behindTheScenesStyle) {
-      aspectRatio = "3 / 4";
-    } else if (isMobile) {
-      aspectRatio = tall ? "3 / 4" : "3 / 5";
-    } else {
-      aspectRatio = tall ? "3 / 4" : "3 / 3";
-    }
+
+  if (isMobile) {
+    aspectRatio = tall ? "3 / 4" : "3 / 5";
+  } else {
+    aspectRatio = tall ? "3 / 4" : "3 / 3";
+  }
   
   const articleDate = date ? DateTime.fromISO(date).toFormat("dd MMMM @ t") : DateTime.now().toFormat("dd MMMM @ t")
 
@@ -670,7 +669,7 @@ function ArticleCard({
           position: "relative",
           background: image ? undefined : color,
           color: textColor ? textColor : "white",
-          aspectRatio: behindTheScenesStyle ? "3 / 4" : aspectRatio,
+          aspectRatio: aspectRatio,
           width: "100%",
           boxShadow: behindTheScenesStyle
             ? "none"
@@ -692,6 +691,8 @@ function ArticleCard({
                 width: "100%",
                 height: behindTheScenesStyle ? "80%" : "100%",
                 objectFit: "cover",
+                objectPosition:
+                  title === "Behind the scenes at NORA" ? "center top" : "center",
                 position: "absolute",
                 top: 0,
                 left: 0,
@@ -767,11 +768,15 @@ function ArticleCard({
                   color: behindTheScenesStyle ? "#fff" : undefined,
                 }}
               >
-              {title === "The future of shopping might look a lot like its past"
-              ? isMobile
-                ? "The future of\nshopping\nmight look a lot\nlike its past"
-                : "The future of shopping\nmight look a lot like\nits past"
-              : title}
+              {title === "The future of shopping might look a lot like its past" ? (
+                isMobile
+                  ? "The future of\nshopping\nmight look a lot\nlike its past"
+                  : "The future of shopping\nmight look a lot like\nits past"
+              ) : behindTheScenesStyle ? (
+                title?.replace(" at ", " at\n")
+              ) : (
+                title
+              )}
             </h3>
             {!behindTheScenesStyle && author && <span
               className="font-inter" 
