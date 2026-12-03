@@ -75,6 +75,35 @@ export function Body({ content }: { content?: any }) {
         {/* Drop-cap opener */}
         {content?.sections.map((section: any, index: any) => (
           <Reveal key={index} delay={section.type === "heading" ? 0.04 : 0}>
+          {section.type === "button" && section.href && (
+            <a
+              href={section.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-inter"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                alignSelf: "flex-start",
+                backgroundColor: "#9020A9",
+                color: "#fff",
+                borderRadius: "9999px",
+                padding: "8px 28px",
+                fontSize: "clamp(16px, 1.4vw, 20px)",
+                lineHeight: "1.3",
+                letterSpacing: "0.8px",
+                textTransform: "uppercase",
+                textDecoration: "none",
+                whiteSpace: "nowrap",
+                border: "none",
+                outline: "none",
+                boxShadow: "none",
+              }}
+            >
+              {section.label}
+            </a>
+          )}
             {section.type === "paragraph" && (
               <div>
                 {section.dividerBefore && (
